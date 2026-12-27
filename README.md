@@ -10,7 +10,7 @@ Manuscript: "When does borrowing from a data-rich region harm? A simulation stud
 
 - **Results are provisional.** Every stored result comes from one run on a single machine (`results/RUN_LOG.md`) and has not yet been reproduced on a second machine. `make reproduce-sample` reruns a random sample of stored rows from their seeds.
 - **The code awaits independent review.** AI assistance in writing it is declared in the manuscript.
-- **No release has been made**, so there is no DOI yet.
+- **Release 1.0.0** (tag `v1.0.0`) is archived on Zenodo: https://doi.org/10.5281/zenodo.25682961. Changes made to this repository after that tag are not part of the archived copy.
 
 ## Layout
 
@@ -115,7 +115,11 @@ The paper is written for ecological modellers and uses plain names (strategy, co
 
 ## Citation
 
-See `CITATION.cff`. A reference to the article will be added on publication. Please also cite marineSim, whose simulator this study is built on.
+Please cite the archived release:
+
+> Afrifa-Yamoah, E. (2026). *transferHarm: when does borrowing from a data-rich region harm? Code and results of a simulation study of transfer and its uncertainty in spatial species distribution models* (Version v1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25682961
+
+See also `CITATION.cff`. A reference to the article will be added on publication. Please also cite marineSim, whose simulator this study is built on.
 
 ## Licence
 
