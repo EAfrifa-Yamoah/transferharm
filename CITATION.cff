@@ -10,6 +10,9 @@ abstract: >-
   transferHarm R package of this repository, which depends on the marineSim simulator
   (version 2.3.0 or later) and does not modify it.
 type: software
+version: "v1.0.0"
+date-released: "2026-12-27"
+doi: 10.5281/zenodo.25682961
 license: MIT
 repository-code: "https://github.com/EAfrifa-Yamoah/transferHarm"
 authors:
