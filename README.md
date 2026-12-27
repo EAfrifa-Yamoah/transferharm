@@ -87,7 +87,7 @@ The batch files (704 CSV files, about 800 MB) are too large for git. They are di
 - `transfer-harm_batches_harm-map.zip`: experiments E1, E1b to E1f and C1 (560 files)
 - `transfer-harm_batches_uncertainty.zip`: experiments E3, C3, E3p and C3p (144 files)
 
-Where the archives are published (a GitHub release or Zenodo) is to be added here once that is done.
+Both archives are attached to release 1.0.0 on GitHub: https://github.com/EAfrifa-Yamoah/transferharm/releases/tag/v1.0.0
 
 To regenerate them instead:
 
