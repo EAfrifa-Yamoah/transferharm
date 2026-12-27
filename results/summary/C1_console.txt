@@ -1,0 +1,194 @@
+C1: 80 batch files, 2880 datasets, realisations 0,1,2,3,4,5,6,7
+            df
+features       0   1   3
+  all        480 480 480
+  covariates 480 480 480
+
+Monte Carlo standard error of log H per cell: median by arm
+   A0    A1    A2    A4    A5   A6a   A6b    A7    CL 
+0.000 0.070 0.036 0.033 0.006 0.027 0.029 0.014 0.046 
+
+H of A1, latent scale 0.376, covariate shift 0, kappa 1 (rows: feature set and response shift; columns: target n)
+                    10   50  250
+all df 0.0        0.97 1.56 3.08
+all df 1.0        0.94 1.54 3.07
+all df 3.0        1.77 2.60 5.10
+covariates df 0.0 0.99 1.23 1.56
+covariates df 1.0 0.99 1.24 1.59
+covariates df 3.0 1.91 2.50 3.38
+
+H of A2, latent scale 0.376, covariate shift 0, kappa 1 (rows: feature set and response shift; columns: target n)
+                    10   50  250
+all df 0.0        0.88 1.07 1.10
+all df 1.0        0.89 1.06 1.10
+all df 3.0        1.02 1.09 1.19
+covariates df 0.0 0.97 1.14 1.19
+covariates df 1.0 0.97 1.14 1.21
+covariates df 3.0 1.86 2.20 2.10
+
+H of A7, latent scale 0.376, covariate shift 0, kappa 1 (rows: feature set and response shift; columns: target n)
+                    10   50  250
+all df 0.0        0.94 1.00 0.99
+all df 1.0        0.94 0.99 1.00
+all df 3.0        0.99 1.00 1.01
+covariates df 0.0 0.93 0.95 0.98
+covariates df 1.0 0.91 0.95 0.98
+covariates df 3.0 1.06 1.00 0.99
+
+H of A1, latent scale 0.376, covariate shift 1.5, kappa 1 (rows: feature set and response shift; columns: target n)
+                    10   50  250
+all df 0.0        1.35 2.01 3.73
+all df 1.0        0.94 1.48 2.89
+all df 3.0        1.04 1.55 3.10
+covariates df 0.0 1.05 1.41 1.81
+covariates df 1.0 0.99 1.25 1.64
+covariates df 3.0 1.15 1.44 1.87
+
+H of A2, latent scale 0.376, covariate shift 1.5, kappa 1 (rows: feature set and response shift; columns: target n)
+                    10   50  250
+all df 0.0        0.89 1.03 1.10
+all df 1.0        0.87 1.07 1.11
+all df 3.0        0.92 1.04 1.14
+covariates df 0.0 0.97 1.13 1.15
+covariates df 1.0 0.96 1.10 1.16
+covariates df 3.0 1.08 1.20 1.19
+
+H of A7, latent scale 0.376, covariate shift 1.5, kappa 1 (rows: feature set and response shift; columns: target n)
+                    10   50  250
+all df 0.0        0.92 0.97 0.98
+all df 1.0        0.90 1.00 0.99
+all df 3.0        0.96 0.96 1.00
+covariates df 0.0 0.90 0.95 0.98
+covariates df 1.0 0.94 0.96 0.99
+covariates df 3.0 0.98 0.99 0.99
+
+H of A1, latent scale 1, covariate shift 0, kappa 1 (rows: feature set and response shift; columns: target n)
+                    10   50  250
+all df 0.0        1.05 1.76 3.85
+all df 1.0        1.02 1.77 3.70
+all df 3.0        1.57 2.45 5.20
+covariates df 0.0 1.06 1.29 1.71
+covariates df 1.0 1.06 1.29 1.71
+covariates df 3.0 1.50 1.83 2.47
+
+H of A2, latent scale 1, covariate shift 0, kappa 1 (rows: feature set and response shift; columns: target n)
+                    10   50  250
+all df 0.0        0.91 1.02 1.08
+all df 1.0        0.92 1.04 1.08
+all df 3.0        0.98 1.01 1.12
+covariates df 0.0 1.04 1.17 1.25
+covariates df 1.0 1.04 1.17 1.25
+covariates df 3.0 1.45 1.62 1.62
+
+H of A7, latent scale 1, covariate shift 0, kappa 1 (rows: feature set and response shift; columns: target n)
+                    10   50  250
+all df 0.0        0.96 0.97 1.00
+all df 1.0        0.96 0.97 1.00
+all df 3.0        0.98 0.97 0.99
+covariates df 0.0 0.97 0.95 0.99
+covariates df 1.0 0.96 0.95 0.99
+covariates df 3.0 1.02 0.98 1.00
+
+H of A1, latent scale 1, covariate shift 1.5, kappa 1 (rows: feature set and response shift; columns: target n)
+                    10   50  250
+all df 0.0        1.42 2.32 4.90
+all df 1.0        1.09 1.84 3.89
+all df 3.0        1.17 1.90 3.96
+covariates df 0.0 1.31 1.61 2.14
+covariates df 1.0 1.15 1.42 1.88
+covariates df 3.0 1.23 1.45 1.95
+
+H of A2, latent scale 1, covariate shift 1.5, kappa 1 (rows: feature set and response shift; columns: target n)
+                    10   50  250
+all df 0.0        0.94 1.03 1.09
+all df 1.0        0.91 1.01 1.07
+all df 3.0        0.94 1.01 1.07
+covariates df 0.0 1.19 1.22 1.23
+covariates df 1.0 1.08 1.15 1.20
+covariates df 3.0 1.14 1.17 1.20
+
+H of A7, latent scale 1, covariate shift 1.5, kappa 1 (rows: feature set and response shift; columns: target n)
+                    10   50  250
+all df 0.0        0.95 0.98 0.99
+all df 1.0        0.95 0.99 0.99
+all df 3.0        0.95 0.97 1.00
+covariates df 0.0 1.01 0.97 0.99
+covariates df 1.0 1.00 0.98 0.99
+covariates df 3.0 1.01 0.98 0.99
+
+Hypotheses (log H scale; 95% t interval over realisations; H_ratio = exp(estimate)):
+                         realisations latent_scale                                                                         hypothesis estimate     lo     hi H_ratio n
+ 2 to 7 (confirmatory for H1a to H1c)        0.376               H1a covariates only: A2 log H at df 3, dx 0, n >= 50 (predicted > 0)    0.772  0.573  0.971   2.165 6
+ 2 to 7 (confirmatory for H1a to H1c)        0.376       H1b same cells: A2 log H, all features minus covariates only (predicted < 0)   -0.634 -0.819 -0.450   0.530 6
+ 2 to 7 (confirmatory for H1a to H1c)        0.376           H1c covariates only at df 3: A2 log H, dx 1.5 minus dx 0 (predicted < 0)   -0.610 -0.743 -0.477   0.543 6
+ 2 to 7 (confirmatory for H1a to H1c)        0.376                                      (descriptive) gated A7 log H in the H1a cells   -0.001 -0.021  0.019   0.999 6
+ 2 to 7 (confirmatory for H1a to H1c)        0.376                                    (descriptive) stacked A5 log H in the H1a cells    0.004 -0.006  0.014   1.004 6
+ 2 to 7 (confirmatory for H1a to H1c)        0.376                       (descriptive) pseudo-observations A6a log H in the H1a cells    0.567  0.410  0.723   1.762 6
+ 2 to 7 (confirmatory for H1a to H1c)        0.376                     (descriptive) stacked A5 minus gated A7 log H in the H1a cells    0.005 -0.018  0.028   1.005 6
+ 2 to 7 (confirmatory for H1a to H1c)        0.376 H1 original: A2 log H, all features, df 0.5 to 1, n >= 50, kappa 1 (predicted > 0)    0.096  0.061  0.132   1.101 6
+ 2 to 7 (confirmatory for H1a to H1c)        0.376               H2a A4 minus A2, covariate shift alone, all features (predicted < 0)    0.007 -0.032  0.046   1.007 6
+ 2 to 7 (confirmatory for H1a to H1c)        0.376       H2b A4 minus A2, response shift alone up to df 1, all features (predicted 0)   -0.001 -0.006  0.003   0.999 6
+ 2 to 7 (confirmatory for H1a to H1c)        1.000               H1a covariates only: A2 log H at df 3, dx 0, n >= 50 (predicted > 0)    0.439  0.272  0.607   1.552 6
+ 2 to 7 (confirmatory for H1a to H1c)        1.000       H1b same cells: A2 log H, all features minus covariates only (predicted < 0)   -0.366 -0.524 -0.208   0.693 6
+ 2 to 7 (confirmatory for H1a to H1c)        1.000           H1c covariates only at df 3: A2 log H, dx 1.5 minus dx 0 (predicted < 0)   -0.314 -0.424 -0.203   0.731 6
+ 2 to 7 (confirmatory for H1a to H1c)        1.000                                      (descriptive) gated A7 log H in the H1a cells   -0.014 -0.032  0.004   0.986 6
+ 2 to 7 (confirmatory for H1a to H1c)        1.000                                    (descriptive) stacked A5 log H in the H1a cells    0.004 -0.007  0.016   1.004 6
+ 2 to 7 (confirmatory for H1a to H1c)        1.000                       (descriptive) pseudo-observations A6a log H in the H1a cells    0.279  0.153  0.406   1.322 6
+ 2 to 7 (confirmatory for H1a to H1c)        1.000                     (descriptive) stacked A5 minus gated A7 log H in the H1a cells    0.018  0.002  0.035   1.018 6
+ 2 to 7 (confirmatory for H1a to H1c)        1.000 H1 original: A2 log H, all features, df 0.5 to 1, n >= 50, kappa 1 (predicted > 0)    0.059 -0.011  0.130   1.061 6
+ 2 to 7 (confirmatory for H1a to H1c)        1.000               H2a A4 minus A2, covariate shift alone, all features (predicted < 0)   -0.012 -0.047  0.024   0.988 6
+ 2 to 7 (confirmatory for H1a to H1c)        1.000       H2b A4 minus A2, response shift alone up to df 1, all features (predicted 0)   -0.004 -0.009  0.002   0.996 6
+                         0 to 7 (all)        0.376               H1a covariates only: A2 log H at df 3, dx 0, n >= 50 (predicted > 0)    0.764  0.627  0.900   2.146 8
+                         0 to 7 (all)        0.376       H1b same cells: A2 log H, all features minus covariates only (predicted < 0)   -0.634 -0.759 -0.509   0.531 8
+                         0 to 7 (all)        0.376           H1c covariates only at df 3: A2 log H, dx 1.5 minus dx 0 (predicted < 0)   -0.586 -0.695 -0.477   0.557 8
+                         0 to 7 (all)        0.376                                      (descriptive) gated A7 log H in the H1a cells   -0.003 -0.017  0.010   0.997 8
+                         0 to 7 (all)        0.376                                    (descriptive) stacked A5 log H in the H1a cells    0.004 -0.008  0.015   1.004 8
+                         0 to 7 (all)        0.376                       (descriptive) pseudo-observations A6a log H in the H1a cells    0.555  0.449  0.662   1.742 8
+                         0 to 7 (all)        0.376                     (descriptive) stacked A5 minus gated A7 log H in the H1a cells    0.007 -0.011  0.025   1.007 8
+                         0 to 7 (all)        0.376 H1 original: A2 log H, all features, df 0.5 to 1, n >= 50, kappa 1 (predicted > 0)    0.080  0.045  0.115   1.083 8
+                         0 to 7 (all)        0.376               H2a A4 minus A2, covariate shift alone, all features (predicted < 0)    0.011 -0.017  0.039   1.011 8
+                         0 to 7 (all)        0.376       H2b A4 minus A2, response shift alone up to df 1, all features (predicted 0)   -0.001 -0.005  0.003   0.999 8
+                         0 to 7 (all)        1.000               H1a covariates only: A2 log H at df 3, dx 0, n >= 50 (predicted > 0)    0.482  0.342  0.621   1.619 8
+                         0 to 7 (all)        1.000       H1b same cells: A2 log H, all features minus covariates only (predicted < 0)   -0.422 -0.575 -0.269   0.656 8
+                         0 to 7 (all)        1.000           H1c covariates only at df 3: A2 log H, dx 1.5 minus dx 0 (predicted < 0)   -0.315 -0.412 -0.218   0.730 8
+                         0 to 7 (all)        1.000                                      (descriptive) gated A7 log H in the H1a cells   -0.014 -0.027 -0.002   0.986 8
+                         0 to 7 (all)        1.000                                    (descriptive) stacked A5 log H in the H1a cells    0.006 -0.004  0.015   1.006 8
+                         0 to 7 (all)        1.000                       (descriptive) pseudo-observations A6a log H in the H1a cells    0.304  0.207  0.402   1.355 8
+                         0 to 7 (all)        1.000                     (descriptive) stacked A5 minus gated A7 log H in the H1a cells    0.020  0.008  0.032   1.020 8
+                         0 to 7 (all)        1.000 H1 original: A2 log H, all features, df 0.5 to 1, n >= 50, kappa 1 (predicted > 0)    0.047 -0.007  0.100   1.048 8
+                         0 to 7 (all)        1.000               H2a A4 minus A2, covariate shift alone, all features (predicted < 0)    0.006 -0.031  0.043   1.006 8
+                         0 to 7 (all)        1.000       H2b A4 minus A2, response shift alone up to df 1, all features (predicted 0)   -0.002 -0.007  0.002   0.998 8
+
+Gate regret (A7 risk over the better of A0 and A2, minus 1):
+                    10     50    250
+all 0.376        0.088  0.029 -0.001
+all 1            0.071  0.032  0.004
+covariates 0.376 0.030 -0.025 -0.014
+covariates 1     0.050 -0.015 -0.008
+
+Can harm be flagged from the data in hand? (dataset level; AUC for flagging log H > 0)
+ latent_scale   features arm diagnostic spearman auc_flag_harm share_harm   n
+        0.376        all  A1    di_mean   -0.063         0.486      0.847 720
+        0.376        all  A1    cal_dev   -0.236         0.356      0.847 717
+        0.376        all  A1     gate_w   -0.248         0.575      0.847 720
+        0.376        all  A2    di_mean   -0.074         0.480      0.618 720
+        0.376        all  A2    cal_dev   -0.204         0.386      0.618 717
+        0.376        all  A2     gate_w   -0.028         0.545      0.618 720
+        0.376 covariates  A1    di_mean   -0.120         0.430      0.871 720
+        0.376 covariates  A1    cal_dev    0.096         0.510      0.871 717
+        0.376 covariates  A1     gate_w   -0.407         0.649      0.871 720
+        0.376 covariates  A2    di_mean   -0.290         0.426      0.817 720
+        0.376 covariates  A2    cal_dev    0.051         0.498      0.817 717
+        0.376 covariates  A2     gate_w   -0.325         0.621      0.817 720
+        1.000        all  A1    di_mean   -0.014         0.536      0.892 720
+        1.000        all  A1    cal_dev   -0.215         0.408      0.892 712
+        1.000        all  A1     gate_w   -0.075         0.493      0.892 720
+        1.000        all  A2    di_mean   -0.060         0.476      0.564 720
+        1.000        all  A2    cal_dev   -0.091         0.442      0.564 712
+        1.000        all  A2     gate_w    0.076         0.474      0.564 720
+        1.000 covariates  A1    di_mean    0.016         0.416      0.900 720
+        1.000 covariates  A1    cal_dev    0.134         0.537      0.900 712
+        1.000 covariates  A1     gate_w   -0.465         0.643      0.900 720
+        1.000 covariates  A2    di_mean   -0.241         0.365      0.851 720
+        1.000 covariates  A2    cal_dev    0.048         0.494      0.851 712
+        1.000 covariates  A2     gate_w   -0.268         0.623      0.851 720

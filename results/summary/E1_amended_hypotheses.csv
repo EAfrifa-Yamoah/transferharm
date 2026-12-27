@@ -1,0 +1,57 @@
+"realisations","latent_scale","hypothesis","estimate","lo","hi","n_real","H_ratio"
+"2 to 7 (confirmatory for H1a to H1c)",0.376,"H1a covariates only: A2 log H at df 3, dx 0, n >= 50 (predicted > 0)",0.792918502434206,0.635028723678668,0.950808281189744,6,2.20983643711202
+"2 to 7 (confirmatory for H1a to H1c)",0.376,"H1b same cells: A2 log H, all features minus covariates only (predicted < 0)",-0.73621747025435,-0.863458238228855,-0.608976702279844,6,0.478922030567225
+"2 to 7 (confirmatory for H1a to H1c)",0.376,"H1c covariates only at df 3: A2 log H, dx 1.5 minus dx 0 (predicted < 0)",-0.667665969287654,-0.760130354797799,-0.575201583777509,6,0.512904316225152
+"2 to 7 (confirmatory for H1a to H1c)",0.376,"H1d same cells: A2 log H, region indicator minus covariates only (predicted < 0)",-0.731747931895183,-0.904362568607209,-0.559133295183156,6,0.48106738174716
+"2 to 7 (confirmatory for H1a to H1c)",0.376,"(estimate) A2 log H with the region indicator in the H1a cells",0.0611705705390235,-0.0214032629848229,0.14374440406287,6,1.06308022889095
+"2 to 7 (confirmatory for H1a to H1c)",0.376,"(estimate) share of covariates-only harm removed by the region indicator, 1 - logH(region)/logH(cov)",0.922253069723492,0.825842855389894,1.01866328405709,6,2.51495036991175
+"2 to 7 (confirmatory for H1a to H1c)",0.376,"(estimate) remaining gap: A2 log H, region indicator minus all features",0.00446953835916699,-0.0716821464830693,0.0806212232014033,6,1.00447954164354
+"2 to 7 (confirmatory for H1a to H1c)",0.376,"(descriptive) gated A7 log H in the H1a cells",-0.0141511170519461,-0.0308111260446365,0.00250889194074436,6,0.985948539367915
+"2 to 7 (confirmatory for H1a to H1c)",0.376,"(descriptive) stacked A5 log H in the H1a cells",-0.0201696221848433,-0.0640007585729517,0.0236615142032652,6,0.980032423966395
+"2 to 7 (confirmatory for H1a to H1c)",0.376,"(descriptive) pseudo-observations A6a log H in the H1a cells",0.585413804752136,0.446108684375771,0.724718925128502,6,1.79573391514308
+"2 to 7 (confirmatory for H1a to H1c)",0.376,"(descriptive) stacked A5 minus gated A7 log H in the H1a cells",-0.00601850513289719,-0.0469346884440755,0.0348976781782812,6,0.993999569789603
+"2 to 7 (confirmatory for H1a to H1c)",0.376,"H1 original: A2 log H, all features, df 0.5 to 1, n >= 50, kappa 1 (predicted > 0)",-0.00141699219992545,-0.0415771308468091,0.0387431464469582,6,0.998584011259501
+"2 to 7 (confirmatory for H1a to H1c)",0.376,"H2a A4 minus A2, covariate shift alone, all features (predicted < 0)",-0.0211247581464664,-0.0414374698107639,-0.00081204648216884,6,0.979096806646712
+"2 to 7 (confirmatory for H1a to H1c)",0.376,"H2b A4 minus A2, response shift alone up to df 1, all features (predicted 0)",-0.000542679798242489,-0.00596932228686317,0.00488396269037819,6,0.999457467425806
+"2 to 7 (confirmatory for H1a to H1c)",1,"H1a covariates only: A2 log H at df 3, dx 0, n >= 50 (predicted > 0)",0.360319815870936,0.216965335244164,0.503674296497708,6,1.43378788936525
+"2 to 7 (confirmatory for H1a to H1c)",1,"H1b same cells: A2 log H, all features minus covariates only (predicted < 0)",-0.325756641493785,-0.471276976309726,-0.180236306677843,6,0.721980866239507
+"2 to 7 (confirmatory for H1a to H1c)",1,"H1c covariates only at df 3: A2 log H, dx 1.5 minus dx 0 (predicted < 0)",-0.261239334593602,-0.371752236907661,-0.150726432279544,6,0.770096586803713
+"2 to 7 (confirmatory for H1a to H1c)",1,"H1d same cells: A2 log H, region indicator minus covariates only (predicted < 0)",-0.30392820733131,-0.427135758416791,-0.180720656245829,6,0.737913841352898
+"2 to 7 (confirmatory for H1a to H1c)",1,"(estimate) A2 log H with the region indicator in the H1a cells",0.0563916085396262,0.0217284600471552,0.0910547570320972,6,1.05801192912677
+"2 to 7 (confirmatory for H1a to H1c)",1,"(estimate) share of covariates-only harm removed by the region indicator, 1 - logH(region)/logH(cov)",0.840296433654577,0.766942081671147,0.913650785638006,6,2.31705372769237
+"2 to 7 (confirmatory for H1a to H1c)",1,"(estimate) remaining gap: A2 log H, region indicator minus all features",0.0218284341624752,-0.0186845303622972,0.0623413986872477,6,1.02206841740333
+"2 to 7 (confirmatory for H1a to H1c)",1,"(descriptive) gated A7 log H in the H1a cells",-0.00843514136933375,-0.0212217885498104,0.00435150581114286,6,0.99160033461723
+"2 to 7 (confirmatory for H1a to H1c)",1,"(descriptive) stacked A5 log H in the H1a cells",-0.00223410737968818,-0.0102206134117868,0.00575239865241048,6,0.997768386380749
+"2 to 7 (confirmatory for H1a to H1c)",1,"(descriptive) pseudo-observations A6a log H in the H1a cells",0.236231069024629,0.12446502971,0.347997108339259,6,1.2664669176347
+"2 to 7 (confirmatory for H1a to H1c)",1,"(descriptive) stacked A5 minus gated A7 log H in the H1a cells",0.00620103398964557,-0.0104895303121264,0.0228915982914175,6,1.00622030020381
+"2 to 7 (confirmatory for H1a to H1c)",1,"H1 original: A2 log H, all features, df 0.5 to 1, n >= 50, kappa 1 (predicted > 0)",0.0334631216518914,-0.0135322932082714,0.0804585365120543,6,1.03402930973028
+"2 to 7 (confirmatory for H1a to H1c)",1,"H2a A4 minus A2, covariate shift alone, all features (predicted < 0)",-0.0193263990126109,-0.0379311250640972,-0.000721672961124648,6,0.980859158527707
+"2 to 7 (confirmatory for H1a to H1c)",1,"H2b A4 minus A2, response shift alone up to df 1, all features (predicted 0)",-0.000969927785413584,-0.00467475570301438,0.00273490013218721,6,0.9990305424425
+"0 to 7 (all)",0.376,"H1a covariates only: A2 log H at df 3, dx 0, n >= 50 (predicted > 0)",0.82021192700506,0.69955942793432,0.9408644260758,8,2.27098106875411
+"0 to 7 (all)",0.376,"H1b same cells: A2 log H, all features minus covariates only (predicted < 0)",-0.751200943051051,-0.843530751996333,-0.658871134105768,8,0.471799607914317
+"0 to 7 (all)",0.376,"H1c covariates only at df 3: A2 log H, dx 1.5 minus dx 0 (predicted < 0)",-0.671866611615331,-0.760223029377645,-0.583510193853017,8,0.510754307514644
+"0 to 7 (all)",0.376,"H1d same cells: A2 log H, region indicator minus covariates only (predicted < 0)",-0.758324689723226,-0.885025483562375,-0.631623895884077,8,0.468450570039217
+"0 to 7 (all)",0.376,"(estimate) A2 log H with the region indicator in the H1a cells",0.0618872372818341,0.00553484202797414,0.118239632535694,8,1.06384237620613
+"0 to 7 (all)",0.376,"(estimate) share of covariates-only harm removed by the region indicator, 1 - logH(region)/logH(cov)",0.924324937352135,0.858939449892309,0.98971042481196,8,2.52016641578322
+"0 to 7 (all)",0.376,"(estimate) remaining gap: A2 log H, region indicator minus all features",-0.00712374667217525,-0.0615762422521974,0.0473287489078469,8,0.99290156706593
+"0 to 7 (all)",0.376,"(descriptive) gated A7 log H in the H1a cells",-0.0138816596047844,-0.0252929176142657,-0.00247040159530301,8,0.98621424634112
+"0 to 7 (all)",0.376,"(descriptive) stacked A5 log H in the H1a cells",-0.0192463297219949,-0.0493381159601623,0.0108454565161724,8,0.980937698368997
+"0 to 7 (all)",0.376,"(descriptive) pseudo-observations A6a log H in the H1a cells",0.601461430601541,0.502286856224751,0.700636004978331,8,1.82478364733519
+"0 to 7 (all)",0.376,"(descriptive) stacked A5 minus gated A7 log H in the H1a cells",-0.00536467011721055,-0.0340038777257638,0.0232745374913427,8,0.994649694027744
+"0 to 7 (all)",0.376,"H1 original: A2 log H, all features, df 0.5 to 1, n >= 50, kappa 1 (predicted > 0)",-0.0144084279508866,-0.0493993458631549,0.0205824899613817,8,0.985694876699426
+"0 to 7 (all)",0.376,"H2a A4 minus A2, covariate shift alone, all features (predicted < 0)",-0.0251994999813624,-0.0411961884724987,-0.00920281149022615,8,0.975115357126555
+"0 to 7 (all)",0.376,"H2b A4 minus A2, response shift alone up to df 1, all features (predicted 0)",0.000216215168945972,-0.00376289679573021,0.00419532713362216,8,1.00021623854513
+"0 to 7 (all)",1,"H1a covariates only: A2 log H at df 3, dx 0, n >= 50 (predicted > 0)",0.393821437345743,0.261910227790392,0.525732646901093,8,1.48263578165624
+"0 to 7 (all)",1,"H1b same cells: A2 log H, all features minus covariates only (predicted < 0)",-0.352746706372014,-0.47995460225421,-0.225538810489818,8,0.70275517424325
+"0 to 7 (all)",1,"H1c covariates only at df 3: A2 log H, dx 1.5 minus dx 0 (predicted < 0)",-0.261500615807374,-0.365469110882508,-0.15753212073224,8,0.76989540131693
+"0 to 7 (all)",1,"H1d same cells: A2 log H, region indicator minus covariates only (predicted < 0)",-0.341361730144955,-0.469346918736831,-0.213376541553079,8,0.71080174327943
+"0 to 7 (all)",1,"(estimate) A2 log H with the region indicator in the H1a cells",0.0524597072007877,0.0278458543636479,0.0770735600379275,8,1.05386009824971
+"0 to 7 (all)",1,"(estimate) share of covariates-only harm removed by the region indicator, 1 - logH(region)/logH(cov)",0.855022200982565,0.795192526469254,0.914851875495876,8,2.35142658397601
+"0 to 7 (all)",1,"(estimate) remaining gap: A2 log H, region indicator minus all features",0.0113849762270588,-0.0215257731828651,0.0442957256369828,8,1.01145003171957
+"0 to 7 (all)",1,"(descriptive) gated A7 log H in the H1a cells",-0.0113812030868887,-0.0212014136276441,-0.00156099254613335,8,0.98868331779789
+"0 to 7 (all)",1,"(descriptive) stacked A5 log H in the H1a cells",-0.00747744464627087,-0.0216780555565171,0.00672316626397534,8,0.992550441892974
+"0 to 7 (all)",1,"(descriptive) pseudo-observations A6a log H in the H1a cells",0.25221511190275,0.158864984380405,0.345565239425094,8,1.28687282917604
+"0 to 7 (all)",1,"(descriptive) stacked A5 minus gated A7 log H in the H1a cells",0.00390375844061783,-0.0109891653743584,0.0187966822555941,8,1.00391138803039
+"0 to 7 (all)",1,"H1 original: A2 log H, all features, df 0.5 to 1, n >= 50, kappa 1 (predicted > 0)",0.0261854109238151,-0.00771636115170056,0.0600871829993307,8,1.02653126093931
+"0 to 7 (all)",1,"H2a A4 minus A2, covariate shift alone, all features (predicted < 0)",-0.0194910906885005,-0.0346340215425627,-0.00434815983443821,8,0.980697632490439
+"0 to 7 (all)",1,"H2b A4 minus A2, response shift alone up to df 1, all features (predicted 0)",-0.00063231460314192,-0.00324205002953595,0.00197742082325211,8,0.999367885265608

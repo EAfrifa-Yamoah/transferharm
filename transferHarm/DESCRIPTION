@@ -1,0 +1,28 @@
+Package: transferHarm
+Title: Two-Region Transfer Experiments for Species Distribution Models
+Version: 1.0.0
+Authors@R:
+    person("Ebenezer", "Afrifa-Yamoah", email = "e.afrifayamoah@ecu.edu.au",
+           role = c("aut", "cre"), comment = c(ORCID = "0000-0003-1741-9249"))
+Description: Simulates a data-rich source region and a sparsely surveyed target
+    region with separately controlled differences in environmental conditions,
+    in the response of the species and in spatial dependence, on top of the
+    'marineSim' simulator. Fits eight strategies for using the source data in a
+    random forest, scores each against the simulated truth, and scores
+    uncertainty estimates for occurrence and for counts.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends:
+    R (>= 4.1.0),
+    marineSim (>= 2.3.0)
+Imports:
+    graphics,
+    ranger (>= 0.14.0),
+    stats
+Suggests:
+    testthat (>= 3.0.0)
+Remotes:
+    EAfrifa-Yamoah/marinesim/marineSim@v2.3.0
+Config/testthat/edition: 3
+Roxygen: list(markdown = FALSE)
+RoxygenNote: 7.3.1

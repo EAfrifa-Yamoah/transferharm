@@ -1,0 +1,41 @@
+"realisations","latent_scale","hypothesis","estimate","lo","hi","n_real","H_ratio"
+"2 to 7 (confirmatory for H1a to H1c)",0.376,"H1a covariates only: A2 log H at df 3, dx 0, n >= 50 (predicted > 0)",0.772277668960936,0.573120645758152,0.971434692163721,6,2.16469109279143
+"2 to 7 (confirmatory for H1a to H1c)",0.376,"H1b same cells: A2 log H, all features minus covariates only (predicted < 0)",-0.634486845958596,-0.81920205927444,-0.449771632642752,6,0.530207496640198
+"2 to 7 (confirmatory for H1a to H1c)",0.376,"H1c covariates only at df 3: A2 log H, dx 1.5 minus dx 0 (predicted < 0)",-0.610209918512432,-0.743417967736558,-0.477001869288307,6,0.543236821639088
+"2 to 7 (confirmatory for H1a to H1c)",0.376,"(descriptive) gated A7 log H in the H1a cells",-0.00110769515375795,-0.0208790310891861,0.0186636407816701,6,0.99889291811406
+"2 to 7 (confirmatory for H1a to H1c)",0.376,"(descriptive) stacked A5 log H in the H1a cells",0.00401440799729668,-0.00628414019158992,0.0143129561861833,6,1.00402247652626
+"2 to 7 (confirmatory for H1a to H1c)",0.376,"(descriptive) pseudo-observations A6a log H in the H1a cells",0.566636755407118,0.410428126763201,0.722845384051034,6,1.76232992643245
+"2 to 7 (confirmatory for H1a to H1c)",0.376,"(descriptive) stacked A5 minus gated A7 log H in the H1a cells",0.00512210315105463,-0.0178581276433138,0.0281023339454231,6,1.00513524354731
+"2 to 7 (confirmatory for H1a to H1c)",0.376,"H1 original: A2 log H, all features, df 0.5 to 1, n >= 50, kappa 1 (predicted > 0)",0.0963283469547988,0.0607997046423415,0.131856989267256,6,1.10112055422447
+"2 to 7 (confirmatory for H1a to H1c)",0.376,"H2a A4 minus A2, covariate shift alone, all features (predicted < 0)",0.00691106096571126,-0.0320100767909481,0.0458321987223706,6,1.00693499745796
+"2 to 7 (confirmatory for H1a to H1c)",0.376,"H2b A4 minus A2, response shift alone up to df 1, all features (predicted 0)",-0.00118100406889213,-0.00580102600703466,0.00343901786925039,6,0.998819693041956
+"2 to 7 (confirmatory for H1a to H1c)",1,"H1a covariates only: A2 log H at df 3, dx 0, n >= 50 (predicted > 0)",0.43949188390904,0.271506510797108,0.607477257020973,6,1.55191846339561
+"2 to 7 (confirmatory for H1a to H1c)",1,"H1b same cells: A2 log H, all features minus covariates only (predicted < 0)",-0.366357176831331,-0.524444789894901,-0.208269563767761,6,0.693255142308345
+"2 to 7 (confirmatory for H1a to H1c)",1,"H1c covariates only at df 3: A2 log H, dx 1.5 minus dx 0 (predicted < 0)",-0.313604572438918,-0.423888673067736,-0.203320471810099,6,0.73080795263764
+"2 to 7 (confirmatory for H1a to H1c)",1,"(descriptive) gated A7 log H in the H1a cells",-0.0137212562832399,-0.0317402849456016,0.00429777237912187,6,0.98637245106993
+"2 to 7 (confirmatory for H1a to H1c)",1,"(descriptive) stacked A5 log H in the H1a cells",0.00436398156588678,-0.00745238744797868,0.0161803505797522,6,1.00437351760009
+"2 to 7 (confirmatory for H1a to H1c)",1,"(descriptive) pseudo-observations A6a log H in the H1a cells",0.279384900985509,0.152632867519811,0.406136934451207,6,1.32231620674348
+"2 to 7 (confirmatory for H1a to H1c)",1,"(descriptive) stacked A5 minus gated A7 log H in the H1a cells",0.0180852378491266,0.00150208313638403,0.0346683925618692,6,1.01824976611079
+"2 to 7 (confirmatory for H1a to H1c)",1,"H1 original: A2 log H, all features, df 0.5 to 1, n >= 50, kappa 1 (predicted > 0)",0.0592337603955947,-0.0112713547239222,0.129738875515112,6,1.06102323696479
+"2 to 7 (confirmatory for H1a to H1c)",1,"H2a A4 minus A2, covariate shift alone, all features (predicted < 0)",-0.0117757861734245,-0.0471635207976862,0.0236119484508373,6,0.98829327703955
+"2 to 7 (confirmatory for H1a to H1c)",1,"H2b A4 minus A2, response shift alone up to df 1, all features (predicted 0)",-0.00369628959686551,-0.00942444635766623,0.00203186716393521,6,0.996310533272504
+"0 to 7 (all)",0.376,"H1a covariates only: A2 log H at df 3, dx 0, n >= 50 (predicted > 0)",0.763670608884434,0.627462692006238,0.89987852576263,8,2.14613941872314
+"0 to 7 (all)",0.376,"H1b same cells: A2 log H, all features minus covariates only (predicted < 0)",-0.633708865528312,-0.758581816502417,-0.508835914554208,8,0.530620148193177
+"0 to 7 (all)",0.376,"H1c covariates only at df 3: A2 log H, dx 1.5 minus dx 0 (predicted < 0)",-0.586012539092948,-0.695360262123202,-0.476664816062694,8,0.556542055834145
+"0 to 7 (all)",0.376,"(descriptive) gated A7 log H in the H1a cells",-0.00327566021020062,-0.0170408788062471,0.0104895583858458,8,0.996729698911555
+"0 to 7 (all)",0.376,"(descriptive) stacked A5 log H in the H1a cells",0.00378350904436288,-0.00774374870853253,0.0153107667972583,8,1.00379067555004
+"0 to 7 (all)",0.376,"(descriptive) pseudo-observations A6a log H in the H1a cells",0.555290929340071,0.448540682851871,0.662041175828271,8,1.74244784024121
+"0 to 7 (all)",0.376,"(descriptive) stacked A5 minus gated A7 log H in the H1a cells",0.0070591692545635,-0.0107034054420373,0.0248217439511643,8,1.00708414392206
+"0 to 7 (all)",0.376,"H1 original: A2 log H, all features, df 0.5 to 1, n >= 50, kappa 1 (predicted > 0)",0.0801861460428655,0.0450894101395827,0.115282881946148,8,1.0834887360452
+"0 to 7 (all)",0.376,"H2a A4 minus A2, covariate shift alone, all features (predicted < 0)",0.0109519538587873,-0.0174960962298164,0.039400003947391,8,1.01101214604544
+"0 to 7 (all)",0.376,"H2b A4 minus A2, response shift alone up to df 1, all features (predicted 0)",-0.00109798561112926,-0.00472425915950921,0.00252828793725068,8,0.998902616954516
+"0 to 7 (all)",1,"H1a covariates only: A2 log H at df 3, dx 0, n >= 50 (predicted > 0)",0.481735586807268,0.342226679472205,0.621244494142331,8,1.61888167503307
+"0 to 7 (all)",1,"H1b same cells: A2 log H, all features minus covariates only (predicted < 0)",-0.422327760432795,-0.575439535554084,-0.269215985311505,8,0.655519150938782
+"0 to 7 (all)",1,"H1c covariates only at df 3: A2 log H, dx 1.5 minus dx 0 (predicted < 0)",-0.314928220990288,-0.412075039269713,-0.217781402710863,8,0.729841259671814
+"0 to 7 (all)",1,"(descriptive) gated A7 log H in the H1a cells",-0.0142991530997386,-0.0267184325443408,-0.00187987365513646,8,0.985802594245657
+"0 to 7 (all)",1,"(descriptive) stacked A5 log H in the H1a cells",0.00551249196031688,-0.00403792756207839,0.0150629114827122,8,1.00552771370118
+"0 to 7 (all)",1,"(descriptive) pseudo-observations A6a log H in the H1a cells",0.304131759745389,0.206513621167141,0.401749898323636,8,1.35544763776011
+"0 to 7 (all)",1,"(descriptive) stacked A5 minus gated A7 log H in the H1a cells",0.0198116450600555,0.00806747291819117,0.0315558172019198,8,1.02000919816063
+"0 to 7 (all)",1,"H1 original: A2 log H, all features, df 0.5 to 1, n >= 50, kappa 1 (predicted > 0)",0.0465186688460964,-0.00660568844316278,0.0996430261353556,8,1.0476176366984
+"0 to 7 (all)",1,"H2a A4 minus A2, covariate shift alone, all features (predicted < 0)",0.00614370837395536,-0.0311348632648984,0.0434222800128092,8,1.00616261965888
+"0 to 7 (all)",1,"H2b A4 minus A2, response shift alone up to df 1, all features (predicted 0)",-0.0024709305158644,-0.00701670766192161,0.00207484663019281,8,0.997532119720118

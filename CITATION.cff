@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite this repository. A reference to the article will be added on publication."
+title: "transferHarm: when does borrowing from a data-rich region harm? Code and results of a simulation study of transfer and its uncertainty in spatial species distribution models"
+abstract: >-
+  R package, scripts, analysis plan and summary results of a simulation study in which paired source and
+  target regions differ by covariate shift, response shift or dependence shift. Random
+  forest models that use the source data in seven ways are compared with a model fitted
+  to the target sites alone, and uncertainty estimates are scored against the simulated
+  truth. The two-region generator, the strategies and the uncertainty estimates are in the
+  transferHarm R package of this repository, which depends on the marineSim simulator
+  (version 2.3.0 or later) and does not modify it.
+type: software
+license: MIT
+repository-code: "https://github.com/EAfrifa-Yamoah/transferHarm"
+authors:
+  - family-names: Afrifa-Yamoah
+    given-names: Ebenezer
+    email: e.afrifayamoah@ecu.edu.au
+    affiliation: "School of Science, Edith Cowan University, Perth, Western Australia"
+    orcid: "https://orcid.org/0000-0003-1741-9249"
+keywords:
+  - species distribution model
+  - transferability
+  - data-limited regions
+  - dataset shift
+  - random forest
+  - uncertainty quantification
+  - simulation study

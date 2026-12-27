@@ -1,0 +1,9 @@
+"latent_scale","hypothesis","estimate","lo","hi","n_real"
+0.376,"H1 pooled A2: mean log H where df >= 0.5 and n >= 50 (predicted > 0)",-0.0414291061873198,-0.396142241447559,0.31328402907292,2
+0.376,"H2a weighted A4 minus pooled A2, covariate shift alone (predicted < 0)",-0.0374237254860506,-0.190723575043407,0.115876124071306,2
+0.376,"H2b weighted A4 minus pooled A2, response shift alone (predicted 0)",0.00249290007051135,-0.027382407344416,0.0323682074854387,2
+0.376,"H3 pseudo-labels A6b: kappa != 1 minus kappa = 1 (predicted > 0)",0.00729722168147272,-0.00913747615491557,0.023731919517861,2
+1,"H1 pooled A2: mean log H where df >= 0.5 and n >= 50 (predicted > 0)",0.0047354728926617,-0.224018709427881,0.233489655213205,2
+1,"H2a weighted A4 minus pooled A2, covariate shift alone (predicted < 0)",-0.0199851657161691,-0.261816327534724,0.221845996102386,2
+1,"H2b weighted A4 minus pooled A2, response shift alone (predicted 0)",0.00038052494367307,-0.0155922114853844,0.0163532613727306,2
+1,"H3 pseudo-labels A6b: kappa != 1 minus kappa = 1 (predicted > 0)",0.000478513017638391,-0.00192817716895791,0.00288520320423469,2

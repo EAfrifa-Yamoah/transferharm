@@ -1,0 +1,13 @@
+"latent_scale","features","n_t","regret"
+0.376,"all",10,0.088
+1,"all",10,0.071
+0.376,"covariates",10,0.03
+1,"covariates",10,0.05
+0.376,"all",50,0.029
+1,"all",50,0.032
+0.376,"covariates",50,-0.025
+1,"covariates",50,-0.015
+0.376,"all",250,-0.001
+1,"all",250,0.004
+0.376,"covariates",250,-0.014
+1,"covariates",250,-0.008

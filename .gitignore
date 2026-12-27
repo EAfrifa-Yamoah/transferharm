@@ -1,0 +1,28 @@
+# R
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.Rprofile
+*.Rproj
+Rplots.pdf
+
+# os
+.DS_Store
+
+# Batch results are too large for git. They are distributed as archives and
+# unpacked into these folders (README.md, "Batch results").
+results/E1/
+results/E1b/
+results/E1c/
+results/E1d/
+results/E1e/
+results/E1f/
+results/C1/
+results/E3/
+results/C3/
+results/E3p/
+results/C3p/
+
+# Logs written by the drivers
+results/*.log

@@ -1,0 +1,473 @@
+C3: 4320 datasets, realisations 0,1,2,3,4,5
+
+Spread-skill ratio, pooled arm A2 (1 is honest, below 1 overconfident), by single shift:
+              none covariate response dependence
+all U1_y n010   NA        NA       NA         NA
+all U1_y n050   NA        NA       NA         NA
+all U1_y n250   NA        NA       NA         NA
+all U2_p n010 0.49      0.56     0.52       0.49
+all U2_p n050 0.55      0.52     0.50       0.56
+all U2_p n250 0.61      0.61     0.59       0.62
+all U2_y n010   NA        NA       NA         NA
+all U2_y n050   NA        NA       NA         NA
+all U2_y n250   NA        NA       NA         NA
+all U3_p n010 0.25      0.37     0.33       0.25
+all U3_p n050 0.27      0.38     0.36       0.27
+all U3_p n250 0.32      0.45     0.43       0.32
+all U4_y n010   NA        NA       NA         NA
+all U4_y n050   NA        NA       NA         NA
+all U4_y n250   NA        NA       NA         NA
+all U5_y n010   NA        NA       NA         NA
+all U5_y n050   NA        NA       NA         NA
+all U5_y n250   NA        NA       NA         NA
+all U6_y n010   NA        NA       NA         NA
+all U6_y n050   NA        NA       NA         NA
+all U6_y n250   NA        NA       NA         NA
+all U7_y n010   NA        NA       NA         NA
+all U7_y n050   NA        NA       NA         NA
+all U7_y n250   NA        NA       NA         NA
+all di n010     NA        NA       NA         NA
+all di n050     NA        NA       NA         NA
+all di n250     NA        NA       NA         NA
+cov U1_y n010   NA        NA       NA         NA
+cov U1_y n050   NA        NA       NA         NA
+cov U1_y n250   NA        NA       NA         NA
+cov U2_p n010 0.44      0.49     0.44         NA
+cov U2_p n050 0.46      0.51     0.46         NA
+cov U2_p n250 0.52      0.53     0.53         NA
+cov U2_y n010   NA        NA       NA         NA
+cov U2_y n050   NA        NA       NA         NA
+cov U2_y n250   NA        NA       NA         NA
+cov U3_p n010 0.19      0.28     0.19         NA
+cov U3_p n050 0.19      0.27     0.20         NA
+cov U3_p n250 0.21      0.28     0.23         NA
+cov U4_y n010   NA        NA       NA         NA
+cov U4_y n050   NA        NA       NA         NA
+cov U4_y n250   NA        NA       NA         NA
+cov U5_y n010   NA        NA       NA         NA
+cov U5_y n050   NA        NA       NA         NA
+cov U5_y n250   NA        NA       NA         NA
+cov U6_y n010   NA        NA       NA         NA
+cov U6_y n050   NA        NA       NA         NA
+cov U6_y n250   NA        NA       NA         NA
+cov U7_y n010   NA        NA       NA         NA
+cov U7_y n050   NA        NA       NA         NA
+cov U7_y n250   NA        NA       NA         NA
+cov di n010     NA        NA       NA         NA
+cov di n050     NA        NA       NA         NA
+cov di n250     NA        NA       NA         NA
+
+Coverage at nominal 90%, pooled arm A2 (tools ending _y: a new observation; all others: the latent truth):
+              none covariate response dependence
+all U1_y n010 0.91      0.96     0.96       0.90
+all U1_y n050 0.92      0.95     0.95       0.92
+all U1_y n250 0.93      0.95     0.95       0.93
+all U2_p n010 0.53      0.60     0.55       0.52
+all U2_p n050 0.58      0.53     0.50       0.59
+all U2_p n250 0.68      0.59     0.56       0.69
+all U2_y n010 0.82      0.89     0.88       0.82
+all U2_y n050 0.85      0.84     0.85       0.85
+all U2_y n250 0.86      0.84     0.84       0.87
+all U3_p n010 0.28      0.44     0.37       0.28
+all U3_p n050 0.30      0.46     0.42       0.30
+all U3_p n250 0.46      0.58     0.57       0.46
+all U4_y n010 0.67      0.85     0.82       0.67
+all U4_y n050 0.77      0.88     0.87       0.77
+all U4_y n250 0.86      0.91     0.91       0.87
+all U5_y n010 0.67      0.82     0.82       0.67
+all U5_y n050 0.77      0.84     0.87       0.77
+all U5_y n250 0.86      0.88     0.91       0.87
+all U6_y n010 0.90      0.90     0.90       0.89
+all U6_y n050 0.90      0.90     0.90       0.90
+all U6_y n250 0.89      0.89     0.89       0.90
+all U7_y n010 0.90      0.90     0.90       0.89
+all U7_y n050 0.90      0.90     0.89       0.90
+all U7_y n250 0.90      0.90     0.91       0.90
+all di n010     NA        NA       NA         NA
+all di n050     NA        NA       NA         NA
+all di n250     NA        NA       NA         NA
+cov U1_y n010 0.90      0.95     0.94         NA
+cov U1_y n050 0.91      0.95     0.95         NA
+cov U1_y n250 0.93      0.95     0.97         NA
+cov U2_p n010 0.45      0.51     0.41         NA
+cov U2_p n050 0.47      0.53     0.44         NA
+cov U2_p n250 0.54      0.54     0.53         NA
+cov U2_y n010 0.77      0.83     0.81         NA
+cov U2_y n050 0.79      0.84     0.84         NA
+cov U2_y n250 0.84      0.84     0.90         NA
+cov U3_p n010 0.18      0.32     0.17         NA
+cov U3_p n050 0.18      0.32     0.17         NA
+cov U3_p n250 0.19      0.33     0.21         NA
+cov U4_y n010 0.78      0.91     0.77         NA
+cov U4_y n050 0.79      0.92     0.80         NA
+cov U4_y n250 0.84      0.94     0.88         NA
+cov U5_y n010 0.78      0.83     0.78         NA
+cov U5_y n050 0.79      0.84     0.80         NA
+cov U5_y n250 0.84      0.88     0.88         NA
+cov U6_y n010 0.90      0.91     0.91         NA
+cov U6_y n050 0.90      0.91     0.90         NA
+cov U6_y n250 0.90      0.90     0.91         NA
+cov U7_y n010 0.90      0.91     0.91         NA
+cov U7_y n050 0.91      0.91     0.90         NA
+cov U7_y n250 0.91      0.91     0.91         NA
+cov di n010     NA        NA       NA         NA
+cov di n050     NA        NA       NA         NA
+cov di n250     NA        NA       NA         NA
+
+Mean absolute error against the latent truth, pooled arm A2:
+              none covariate response dependence
+all U1_y n010 0.59      0.39     0.45       0.60
+all U1_y n050 0.47      0.33     0.36       0.46
+all U1_y n250 0.30      0.23     0.24       0.29
+all U2_p n010 0.59      0.39     0.45       0.60
+all U2_p n050 0.47      0.33     0.36       0.46
+all U2_p n250 0.30      0.23     0.24       0.29
+all U2_y n010 0.59      0.39     0.45       0.60
+all U2_y n050 0.47      0.33     0.36       0.46
+all U2_y n250 0.30      0.23     0.24       0.29
+all U3_p n010 0.59      0.39     0.45       0.60
+all U3_p n050 0.47      0.33     0.36       0.46
+all U3_p n250 0.30      0.23     0.24       0.29
+all U4_y n010 0.59      0.39     0.45       0.60
+all U4_y n050 0.47      0.33     0.36       0.46
+all U4_y n250 0.30      0.23     0.24       0.29
+all U5_y n010 0.59      0.39     0.45       0.60
+all U5_y n050 0.47      0.33     0.36       0.46
+all U5_y n250 0.30      0.23     0.24       0.29
+all U6_y n010 0.59      0.39     0.45       0.60
+all U6_y n050 0.47      0.33     0.36       0.46
+all U6_y n250 0.30      0.23     0.24       0.29
+all U7_y n010 0.59      0.39     0.45       0.60
+all U7_y n050 0.47      0.33     0.36       0.46
+all U7_y n250 0.30      0.23     0.24       0.29
+all di n010   0.59      0.39     0.45       0.60
+all di n050   0.47      0.33     0.36       0.46
+all di n250   0.30      0.23     0.24       0.29
+cov U1_y n010 0.64      0.44     0.66         NA
+cov U1_y n050 0.62      0.39     0.62         NA
+cov U1_y n250 0.56      0.34     0.50         NA
+cov U2_p n010 0.64      0.44     0.66         NA
+cov U2_p n050 0.62      0.39     0.62         NA
+cov U2_p n250 0.56      0.34     0.50         NA
+cov U2_y n010 0.64      0.44     0.66         NA
+cov U2_y n050 0.62      0.39     0.62         NA
+cov U2_y n250 0.56      0.34     0.50         NA
+cov U3_p n010 0.64      0.44     0.66         NA
+cov U3_p n050 0.62      0.39     0.62         NA
+cov U3_p n250 0.56      0.34     0.50         NA
+cov U4_y n010 0.64      0.44     0.66         NA
+cov U4_y n050 0.62      0.39     0.62         NA
+cov U4_y n250 0.56      0.34     0.50         NA
+cov U5_y n010 0.64      0.44     0.66         NA
+cov U5_y n050 0.62      0.39     0.62         NA
+cov U5_y n250 0.56      0.34     0.50         NA
+cov U6_y n010 0.64      0.44     0.66         NA
+cov U6_y n050 0.62      0.39     0.62         NA
+cov U6_y n250 0.56      0.34     0.50         NA
+cov U7_y n010 0.64      0.44     0.66         NA
+cov U7_y n050 0.62      0.39     0.62         NA
+cov U7_y n250 0.56      0.34     0.50         NA
+cov di n010   0.64      0.44     0.66         NA
+cov di n050   0.62      0.39     0.62         NA
+cov di n250   0.56      0.34     0.50         NA
+
+Rank correlation of reported uncertainty with true absolute error, pooled arm A2:
+               none covariate response dependence
+all U1_y n010  0.15      0.21     0.15       0.15
+all U1_y n050  0.21      0.26     0.26       0.22
+all U1_y n250  0.41      0.44     0.45       0.41
+all U2_p n010  0.15      0.18     0.21       0.17
+all U2_p n050  0.17      0.19     0.24       0.20
+all U2_p n250  0.35      0.36     0.39       0.35
+all U2_y n010  0.17      0.21     0.16       0.19
+all U2_y n050  0.24      0.26     0.27       0.25
+all U2_y n250  0.42      0.45     0.46       0.43
+all U3_p n010  0.08      0.08     0.03       0.10
+all U3_p n050  0.14      0.11     0.12       0.14
+all U3_p n250  0.22      0.19     0.20       0.22
+all U4_y n010  0.00      0.00     0.00       0.00
+all U4_y n050  0.00      0.00     0.00       0.00
+all U4_y n250  0.00      0.00     0.00       0.00
+all U5_y n010  0.00     -0.17     0.00      -0.01
+all U5_y n050  0.00     -0.13     0.01       0.00
+all U5_y n250  0.00     -0.10     0.01       0.00
+all U6_y n010  0.00      0.00     0.00       0.01
+all U6_y n050  0.00      0.00     0.00       0.00
+all U6_y n250  0.00      0.00     0.00       0.00
+all U7_y n010  0.00      0.00     0.00       0.01
+all U7_y n050  0.05      0.06     0.02       0.06
+all U7_y n250  0.14      0.27     0.25       0.15
+all di n010    0.00     -0.11     0.10       0.00
+all di n050    0.03     -0.06     0.08       0.04
+all di n250    0.06      0.01     0.06       0.06
+cov U1_y n010  0.12      0.21     0.17         NA
+cov U1_y n050  0.14      0.26     0.19         NA
+cov U1_y n250  0.17      0.33     0.21         NA
+cov U2_p n010  0.05      0.18     0.36         NA
+cov U2_p n050  0.07      0.25     0.37         NA
+cov U2_p n250  0.11      0.33     0.36         NA
+cov U2_y n010  0.10      0.20     0.16         NA
+cov U2_y n050  0.13      0.28     0.19         NA
+cov U2_y n250  0.20      0.36     0.26         NA
+cov U3_p n010  0.06      0.06     0.02         NA
+cov U3_p n050  0.08      0.07     0.04         NA
+cov U3_p n250  0.10      0.11     0.08         NA
+cov U4_y n010  0.00      0.00     0.00         NA
+cov U4_y n050  0.00     -0.01    -0.01         NA
+cov U4_y n250 -0.01      0.00     0.00         NA
+cov U5_y n010  0.01     -0.16    -0.01         NA
+cov U5_y n050  0.00     -0.22    -0.01         NA
+cov U5_y n250  0.01     -0.26    -0.01         NA
+cov U6_y n010  0.00      0.00     0.00         NA
+cov U6_y n050  0.00      0.00     0.01         NA
+cov U6_y n250 -0.01      0.00     0.00         NA
+cov U7_y n010  0.00      0.00     0.00         NA
+cov U7_y n050  0.06      0.05     0.01         NA
+cov U7_y n250  0.19      0.22     0.10         NA
+cov di n010   -0.02     -0.09     0.07         NA
+cov di n050   -0.03     -0.11     0.06         NA
+cov di n250   -0.05     -0.09     0.03         NA
+
+Mean width of the 90% interval (log1p scale), pooled arm A2:
+              none covariate response dependence
+all U1_y n010 2.04      1.70     1.78       2.04
+all U1_y n050 1.89      1.49     1.55       1.90
+all U1_y n250 1.52      1.26     1.29       1.50
+all U2_y n010 2.26      1.92     2.00       2.26
+all U2_y n050 2.02      1.58     1.64       2.01
+all U2_y n250 1.60      1.33     1.35       1.59
+all U4_y n010 1.77      1.77     1.77       1.78
+all U4_y n050 1.77      1.78     1.78       1.78
+all U4_y n250 1.77      1.77     1.78       1.77
+all U5_y n010 1.78      1.69     1.77       1.78
+all U5_y n050 1.77      1.68     1.78       1.78
+all U5_y n250 1.77      1.68     1.77       1.77
+all U6_y n010 2.81      2.18     2.27       2.80
+all U6_y n050 2.40      1.89     1.95       2.39
+all U6_y n250 1.96      1.66     1.70       1.93
+all U7_y n010 2.81      2.18     2.27       2.80
+all U7_y n050 2.41      1.91     1.94       2.43
+all U7_y n250 2.03      1.66     1.73       2.00
+cov U1_y n010 2.02      1.65     2.02         NA
+cov U1_y n050 2.04      1.59     2.02         NA
+cov U1_y n250 2.06      1.49     1.99         NA
+cov U2_y n010 2.26      1.81     2.25         NA
+cov U2_y n050 2.28      1.75     2.26         NA
+cov U2_y n250 2.33      1.66     2.22         NA
+cov U4_y n010 2.24      2.23     2.23         NA
+cov U4_y n050 2.23      2.23     2.23         NA
+cov U4_y n250 2.25      2.23     2.26         NA
+cov U5_y n010 2.24      1.84     2.23         NA
+cov U5_y n050 2.23      1.84     2.23         NA
+cov U5_y n250 2.25      1.86     2.26         NA
+cov U6_y n010 3.08      2.40     3.04         NA
+cov U6_y n050 2.82      2.16     2.72         NA
+cov U6_y n250 2.58      1.94     2.37         NA
+cov U7_y n010 3.08      2.40     3.04         NA
+cov U7_y n050 2.84      2.20     2.76         NA
+cov U7_y n250 2.63      1.95     2.41         NA
+
+Does the reported uncertainty (variance, or interval width) of the pooled arm flag datasets where pooling harmed?
+   features tool n_t auc_flag_harm share_harm   n
+        all U1_y  10         0.588      0.379 960
+ covariates U1_y  10         0.588      0.644 480
+        all U2_p  10         0.599      0.379 960
+ covariates U2_p  10         0.596      0.644 480
+        all U2_y  10         0.584      0.379 960
+ covariates U2_y  10         0.595      0.644 480
+        all U3_p  10         0.523      0.379 960
+ covariates U3_p  10         0.542      0.644 480
+        all U4_y  10         0.576      0.379 960
+ covariates U4_y  10         0.498      0.644 480
+        all U5_y  10         0.537      0.379 960
+ covariates U5_y  10         0.565      0.644 480
+        all U6_y  10         0.522      0.379 960
+ covariates U6_y  10         0.484      0.644 480
+        all U7_y  10         0.522      0.379 960
+ covariates U7_y  10         0.484      0.644 480
+        all U1_y  50         0.477      0.710 960
+ covariates U1_y  50         0.599      0.908 480
+        all U2_p  50         0.482      0.710 960
+ covariates U2_p  50         0.612      0.908 480
+        all U2_y  50         0.496      0.710 960
+ covariates U2_y  50         0.599      0.908 480
+        all U3_p  50         0.518      0.710 960
+ covariates U3_p  50         0.550      0.908 480
+        all U4_y  50         0.497      0.710 960
+ covariates U4_y  50         0.478      0.908 480
+        all U5_y  50         0.513      0.710 960
+ covariates U5_y  50         0.579      0.908 480
+        all U6_y  50         0.497      0.710 960
+ covariates U6_y  50         0.576      0.908 480
+        all U7_y  50         0.494      0.710 960
+ covariates U7_y  50         0.586      0.908 480
+        all U1_y 250         0.511      0.921 960
+        all U2_p 250         0.505      0.921 960
+        all U2_y 250         0.538      0.921 960
+        all U3_p 250         0.534      0.921 960
+        all U4_y 250         0.560      0.921 960
+        all U5_y 250         0.551      0.921 960
+        all U6_y 250         0.509      0.921 960
+        all U7_y 250         0.522      0.921 960
+
+Error components (stratum all), pooled arm A2: variance V, squared bias B2 and its share of V + B2
+   features n_t  dx df kappa      N      V     B2 share_B2
+        all  10 0.0  0     1 0.1562 0.1156 0.4284   0.7875
+ covariates  10 0.0  0     1 0.1562 0.0372 0.5955   0.9412
+        all  50 0.0  0     1 0.1562 0.1384 0.2350   0.6294
+ covariates  50 0.0  0     1 0.1562 0.0420 0.5539   0.9295
+        all 250 0.0  0     1 0.1562 0.0991 0.0966   0.4937
+ covariates 250 0.0  0     1 0.1562 0.0456 0.4420   0.9065
+        all  10 1.5  0     1 0.1590 0.0622 0.1831   0.7465
+ covariates  10 1.5  0     1 0.1590 0.0258 0.2785   0.9153
+        all  50 1.5  0     1 0.1590 0.0729 0.1101   0.6018
+ covariates  50 1.5  0     1 0.1590 0.0302 0.2265   0.8825
+        all 250 1.5  0     1 0.1590 0.0548 0.0479   0.4664
+ covariates 250 1.5  0     1 0.1590 0.0297 0.1679   0.8497
+        all  10 0.0  3     1 0.1547 0.0796 0.2226   0.7366
+ covariates  10 0.0  3     1 0.1547 0.0373 0.5887   0.9405
+        all  50 0.0  3     1 0.1547 0.0840 0.1259   0.5999
+ covariates  50 0.0  3     1 0.1547 0.0413 0.5195   0.9263
+        all 250 0.0  3     1 0.1547 0.0598 0.0543   0.4758
+ covariates 250 0.0  3     1 0.1547 0.0420 0.3447   0.8914
+        all  10 1.5  3     1 0.1704 0.0831 0.2838   0.7736
+ covariates  10 1.5  3     1 0.1704 0.0332 0.4386   0.9296
+        all  50 1.5  3     1 0.1704 0.0897 0.1657   0.6487
+ covariates  50 1.5  3     1 0.1704 0.0433 0.3682   0.8949
+        all 250 1.5  3     1 0.1704 0.0709 0.0688   0.4927
+ covariates 250 1.5  3     1 0.1704 0.0400 0.2650   0.8687
+        all  10 0.0  0     2 0.1546 0.1139 0.4404   0.7945
+        all  50 0.0  0     2 0.1546 0.1391 0.2256   0.6186
+        all 250 0.0  0     2 0.1546 0.0974 0.0928   0.4880
+        all  10 1.5  0     2 0.1586 0.0645 0.1869   0.7435
+        all  50 1.5  0     2 0.1586 0.0715 0.1097   0.6056
+        all 250 1.5  0     2 0.1586 0.0540 0.0472   0.4662
+        all  10 0.0  3     2 0.1557 0.0766 0.2190   0.7409
+        all  50 0.0  3     2 0.1557 0.0838 0.1191   0.5869
+        all 250 0.0  3     2 0.1557 0.0582 0.0506   0.4651
+        all  10 1.5  3     2 0.1709 0.0801 0.2773   0.7760
+        all  50 1.5  3     2 0.1709 0.0918 0.1581   0.6327
+        all 250 1.5  3     2 0.1709 0.0696 0.0646   0.4813
+
+Response shift alone, on minus off (d_log_var: change in log reported variance; mse_ratio: true squared error on / off):
+   features arm tool n_t d_log_var d_log_var_lo d_log_var_hi mse_ratio ssr_off ssr_on cov90_off cov90_on
+        all  A0 U1_y  10        NA           NA           NA        NA      NA     NA      0.87     0.89
+ covariates  A0 U1_y  10        NA           NA           NA        NA      NA     NA      0.85     0.88
+        all  A2 U1_y  10        NA           NA           NA        NA      NA     NA      0.91     0.96
+ covariates  A2 U1_y  10        NA           NA           NA        NA      NA     NA      0.90     0.94
+        all  A7 U1_y  10        NA           NA           NA        NA      NA     NA      0.88     0.91
+ covariates  A7 U1_y  10        NA           NA           NA        NA      NA     NA      0.85     0.87
+        all  A0 U2_p  10     -0.99        -1.14        -0.85      0.49    0.55   0.47      0.62     0.58
+ covariates  A0 U2_p  10     -1.00        -1.20        -0.80      0.46    0.53   0.47      0.59     0.58
+        all  A2 U2_p  10     -0.48        -0.62        -0.35      0.55    0.49   0.52      0.53     0.55
+ covariates  A2 U2_p  10     -0.01        -0.02         0.00      0.99    0.44   0.44      0.45     0.41
+        all  A7 U2_p  10     -0.73        -0.81        -0.65      0.51    0.45   0.44      0.52     0.50
+ covariates  A7 U2_p  10     -0.67        -0.85        -0.50      0.53    0.41   0.40      0.45     0.47
+        all  A0 U2_y  10        NA           NA           NA        NA      NA     NA      0.80     0.80
+ covariates  A0 U2_y  10        NA           NA           NA        NA      NA     NA      0.79     0.79
+        all  A2 U2_y  10        NA           NA           NA        NA      NA     NA      0.82     0.88
+ covariates  A2 U2_y  10        NA           NA           NA        NA      NA     NA      0.77     0.81
+        all  A7 U2_y  10        NA           NA           NA        NA      NA     NA      0.75     0.79
+ covariates  A7 U2_y  10        NA           NA           NA        NA      NA     NA      0.70     0.74
+        all  A0 U3_p  10     -0.58        -0.70        -0.47      0.49    0.38   0.40      0.45     0.50
+ covariates  A0 U3_p  10     -0.74        -0.92        -0.55      0.46    0.40   0.41      0.47     0.51
+        all  A2 U3_p  10     -0.03        -0.08         0.02      0.55    0.25   0.33      0.28     0.37
+ covariates  A2 U3_p  10     -0.01        -0.03         0.02      0.99    0.19   0.19      0.18     0.17
+        all  A7 U3_p  10     -0.24        -0.32        -0.16      0.51    0.25   0.32      0.30     0.38
+ covariates  A7 U3_p  10     -0.01        -0.14         0.13      0.53    0.22   0.31      0.25     0.37
+        all  A2 U4_y  10        NA           NA           NA        NA      NA     NA      0.67     0.82
+ covariates  A2 U4_y  10        NA           NA           NA        NA      NA     NA      0.78     0.77
+        all  A2 U5_y  10        NA           NA           NA        NA      NA     NA      0.67     0.82
+ covariates  A2 U5_y  10        NA           NA           NA        NA      NA     NA      0.78     0.78
+        all  A0 U6_y  10        NA           NA           NA        NA      NA     NA      0.89     0.90
+ covariates  A0 U6_y  10        NA           NA           NA        NA      NA     NA      0.91     0.90
+        all  A2 U6_y  10        NA           NA           NA        NA      NA     NA      0.90     0.90
+ covariates  A2 U6_y  10        NA           NA           NA        NA      NA     NA      0.90     0.91
+        all  A7 U6_y  10        NA           NA           NA        NA      NA     NA      0.86     0.88
+ covariates  A7 U6_y  10        NA           NA           NA        NA      NA     NA      0.87     0.88
+        all  A0 U7_y  10        NA           NA           NA        NA      NA     NA      0.89     0.90
+ covariates  A0 U7_y  10        NA           NA           NA        NA      NA     NA      0.91     0.90
+        all  A2 U7_y  10        NA           NA           NA        NA      NA     NA      0.90     0.90
+ covariates  A2 U7_y  10        NA           NA           NA        NA      NA     NA      0.90     0.91
+        all  A7 U7_y  10        NA           NA           NA        NA      NA     NA      0.86     0.88
+ covariates  A7 U7_y  10        NA           NA           NA        NA      NA     NA      0.87     0.88
+        all  A0 U1_y  50        NA           NA           NA        NA      NA     NA      0.92     0.94
+ covariates  A0 U1_y  50        NA           NA           NA        NA      NA     NA      0.91     0.93
+        all  A2 U1_y  50        NA           NA           NA        NA      NA     NA      0.92     0.95
+ covariates  A2 U1_y  50        NA           NA           NA        NA      NA     NA      0.91     0.95
+        all  A7 U1_y  50        NA           NA           NA        NA      NA     NA      0.91     0.93
+ covariates  A7 U1_y  50        NA           NA           NA        NA      NA     NA      0.89     0.92
+        all  A0 U2_p  50     -0.95        -1.04        -0.86      0.53    0.57   0.49      0.64     0.55
+ covariates  A0 U2_p  50     -0.99        -1.04        -0.95      0.44    0.55   0.50      0.60     0.55
+        all  A2 U2_p  50     -0.76        -0.87        -0.64      0.56    0.55   0.50      0.58     0.50
+ covariates  A2 U2_p  50     -0.04        -0.07        -0.02      0.94    0.46   0.46      0.47     0.44
+        all  A7 U2_p  50     -0.78        -0.87        -0.70      0.53    0.46   0.42      0.53     0.46
+ covariates  A7 U2_p  50     -0.62        -0.71        -0.53      0.46    0.42   0.45      0.47     0.48
+        all  A0 U2_y  50        NA           NA           NA        NA      NA     NA      0.87     0.84
+ covariates  A0 U2_y  50        NA           NA           NA        NA      NA     NA      0.85     0.83
+        all  A2 U2_y  50        NA           NA           NA        NA      NA     NA      0.85     0.85
+ covariates  A2 U2_y  50        NA           NA           NA        NA      NA     NA      0.79     0.84
+        all  A7 U2_y  50        NA           NA           NA        NA      NA     NA      0.78     0.79
+ covariates  A7 U2_y  50        NA           NA           NA        NA      NA     NA      0.72     0.80
+        all  A0 U3_p  50     -0.39        -0.48        -0.31      0.53    0.42   0.47      0.50     0.57
+ covariates  A0 U3_p  50     -0.55        -0.66        -0.45      0.44    0.39   0.44      0.45     0.52
+        all  A2 U3_p  50      0.01        -0.07         0.10      0.56    0.27   0.36      0.30     0.42
+ covariates  A2 U3_p  50     -0.01        -0.04         0.02      0.94    0.19   0.20      0.18     0.17
+        all  A7 U3_p  50     -0.12        -0.33         0.09      0.53    0.28   0.36      0.35     0.45
+ covariates  A7 U3_p  50      0.04        -0.16         0.24      0.46    0.26   0.39      0.29     0.43
+        all  A2 U4_y  50        NA           NA           NA        NA      NA     NA      0.77     0.87
+ covariates  A2 U4_y  50        NA           NA           NA        NA      NA     NA      0.79     0.80
+        all  A2 U5_y  50        NA           NA           NA        NA      NA     NA      0.77     0.87
+ covariates  A2 U5_y  50        NA           NA           NA        NA      NA     NA      0.79     0.80
+        all  A0 U6_y  50        NA           NA           NA        NA      NA     NA      0.90     0.89
+ covariates  A0 U6_y  50        NA           NA           NA        NA      NA     NA      0.90     0.90
+        all  A2 U6_y  50        NA           NA           NA        NA      NA     NA      0.90     0.90
+ covariates  A2 U6_y  50        NA           NA           NA        NA      NA     NA      0.90     0.90
+        all  A7 U6_y  50        NA           NA           NA        NA      NA     NA      0.89     0.89
+ covariates  A7 U6_y  50        NA           NA           NA        NA      NA     NA      0.89     0.90
+        all  A0 U7_y  50        NA           NA           NA        NA      NA     NA      0.90     0.89
+ covariates  A0 U7_y  50        NA           NA           NA        NA      NA     NA      0.90     0.90
+        all  A2 U7_y  50        NA           NA           NA        NA      NA     NA      0.90     0.89
+ covariates  A2 U7_y  50        NA           NA           NA        NA      NA     NA      0.91     0.90
+        all  A7 U7_y  50        NA           NA           NA        NA      NA     NA      0.89     0.88
+ covariates  A7 U7_y  50        NA           NA           NA        NA      NA     NA      0.89     0.90
+        all  A0 U1_y 250        NA           NA           NA        NA      NA     NA      0.93     0.95
+ covariates  A0 U1_y 250        NA           NA           NA        NA      NA     NA      0.93     0.95
+        all  A2 U1_y 250        NA           NA           NA        NA      NA     NA      0.93     0.95
+ covariates  A2 U1_y 250        NA           NA           NA        NA      NA     NA      0.93     0.97
+        all  A7 U1_y 250        NA           NA           NA        NA      NA     NA      0.92     0.94
+ covariates  A7 U1_y 250        NA           NA           NA        NA      NA     NA      0.92     0.94
+        all  A0 U2_p 250     -0.72        -0.88        -0.56      0.55    0.63   0.60      0.71     0.60
+ covariates  A0 U2_p 250     -0.99        -1.06        -0.92      0.43    0.58   0.54      0.62     0.56
+        all  A2 U2_p 250     -0.62        -0.73        -0.50      0.59    0.61   0.59      0.68     0.56
+ covariates  A2 U2_p 250     -0.20        -0.24        -0.16      0.79    0.52   0.53      0.54     0.53
+        all  A7 U2_p 250     -0.60        -0.80        -0.39      0.55    0.50   0.50      0.62     0.53
+ covariates  A7 U2_p 250     -0.74        -0.82        -0.66      0.43    0.48   0.50      0.53     0.51
+        all  A0 U2_y 250        NA           NA           NA        NA      NA     NA      0.88     0.85
+ covariates  A0 U2_y 250        NA           NA           NA        NA      NA     NA      0.88     0.84
+        all  A2 U2_y 250        NA           NA           NA        NA      NA     NA      0.86     0.84
+ covariates  A2 U2_y 250        NA           NA           NA        NA      NA     NA      0.84     0.90
+        all  A7 U2_y 250        NA           NA           NA        NA      NA     NA      0.79     0.79
+ covariates  A7 U2_y 250        NA           NA           NA        NA      NA     NA      0.79     0.83
+        all  A0 U3_p 250      0.00        -0.10         0.10      0.55    0.37   0.50      0.52     0.64
+ covariates  A0 U3_p 250      0.10        -0.17         0.37      0.43    0.23   0.36      0.22     0.44
+        all  A2 U3_p 250      0.06        -0.06         0.19      0.59    0.32   0.43      0.46     0.57
+ covariates  A2 U3_p 250     -0.01        -0.06         0.03      0.79    0.21   0.23      0.19     0.21
+        all  A7 U3_p 250      0.18         0.05         0.31      0.55    0.28   0.41      0.42     0.56
+ covariates  A7 U3_p 250      0.33         0.05         0.62      0.43    0.19   0.34      0.18     0.40
+        all  A2 U4_y 250        NA           NA           NA        NA      NA     NA      0.86     0.91
+ covariates  A2 U4_y 250        NA           NA           NA        NA      NA     NA      0.84     0.88
+        all  A2 U5_y 250        NA           NA           NA        NA      NA     NA      0.86     0.91
+ covariates  A2 U5_y 250        NA           NA           NA        NA      NA     NA      0.84     0.88
+        all  A0 U6_y 250        NA           NA           NA        NA      NA     NA      0.90     0.90
+ covariates  A0 U6_y 250        NA           NA           NA        NA      NA     NA      0.90     0.90
+        all  A2 U6_y 250        NA           NA           NA        NA      NA     NA      0.89     0.89
+ covariates  A2 U6_y 250        NA           NA           NA        NA      NA     NA      0.90     0.91
+        all  A7 U6_y 250        NA           NA           NA        NA      NA     NA      0.89     0.89
+ covariates  A7 U6_y 250        NA           NA           NA        NA      NA     NA      0.90     0.90
+        all  A0 U7_y 250        NA           NA           NA        NA      NA     NA      0.90     0.91
+ covariates  A0 U7_y 250        NA           NA           NA        NA      NA     NA      0.91     0.91
+        all  A2 U7_y 250        NA           NA           NA        NA      NA     NA      0.90     0.91
+ covariates  A2 U7_y 250        NA           NA           NA        NA      NA     NA      0.91     0.91
+        all  A7 U7_y 250        NA           NA           NA        NA      NA     NA      0.90     0.90
+ covariates  A7 U7_y 250        NA           NA           NA        NA      NA     NA      0.91     0.91
